@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hn-reddit-mcp": {
+      "type": "streamable-http",
+      "url": "https://hn-reddit-mcp.late-river-a166.workers.dev/mcp"
+    }
+  }
+}

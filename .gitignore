@@ -1,0 +1,14 @@
+# Build output (the ZIP is attached to GitHub releases, not committed)
+dist/
+*.zip
+
+# Never commit credentials
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+node_modules/
+.DS_Store

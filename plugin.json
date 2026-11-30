@@ -1,0 +1,6 @@
+{
+  "name": "hn-reddit-mcp",
+  "version": "1.0.0",
+  "description": "Read-only Hacker News and Reddit research: top/new/best HN stories, full HN discussion threads, and HN search by keyword or time window (for example, everything posted in the last 2 hours). Reddit tools appear when the server operator has enabled them.",
+  "repository": "https://github.com/itsmekeyan/hn-reddit-mcp-perplexity-plugin"
+}

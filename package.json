@@ -1,0 +1,14 @@
+{
+  "name": "hn-reddit-mcp-perplexity-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Perplexity Computer plugin that connects to the hn-reddit-mcp remote MCP server.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "smoke-test": "node scripts/smoke-test.mjs",
+    "build": "bash scripts/build-zip.sh",
+    "test": "node scripts/validate.mjs && node scripts/smoke-test.mjs"
+  }
+}
